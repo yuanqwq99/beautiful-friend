@@ -1,0 +1,59 @@
+{
+  "characters": {
+    "李殊": "Li Shu",
+    "沈宜游": "Shen Yiyou",
+    "李诗珊": "Li Shishan",
+    "李诗姗": "Li Shishan",
+    "艾琳": "Eileen",
+    "艾琳·菲尔顿": "Eileen Felton",
+    "莉莉斯·莱斯利": "Lilith Leslie",
+    "莱斯利": "Leslie",
+    "祝应薄": "Zhu Yingbo",
+    "卢玥": "Lu Yue",
+    "陶久": "Tao Jiu",
+    "弗雷德": "Fred",
+    "弗雷德·达勒": "Fred Daller",
+    "艾迪": "Eddie",
+    "莱顿·艾迪": "Leighton Eddy",
+    "刑沛": "Xing Pei",
+    "管邵": "Guan Shao",
+    "罗宾斯": "Robbins"
+  },
+  "places": {
+    "S市": "S City",
+    "S国": "Country S",
+    "旧金山": "San Francisco",
+    "洛杉矶": "Los Angeles",
+    "伦敦": "London",
+    "纽约": "New York",
+    "首都": "the capital",
+    "南加": "Southern California",
+    "南加州": "Southern California",
+    "北加": "Northern California",
+    "湾区": "the Bay Area",
+    "日内瓦": "Geneva"
+  },
+  "organizations": {
+    "吉纳西斯": "Genesis",
+    "Eps": "Eps",
+    "董事会": "board of directors",
+    "首都大学": "Capital University",
+    "书协": "the Calligraphers' Association"
+  },
+  "concepts": {
+    "流媒帝国": "streaming media empire",
+    "环保公司": "the environmental company",
+    "环保科技公司": "the environmental tech company",
+    "清洁能源": "clean energy",
+    "荷包": "pouch",
+    "环戒": "ring",
+    "上市": "go public",
+    "首席工程师": "chief engineer",
+    "Putnam": "Putnam",
+    "X.Bin的一生": "The Life of X.Bin",
+    "路演": "roadshow",
+    "价格认购": "pricing and subscription",
+    "大马士革蔷薇": "Damask rose",
+    "护身符": "amulet"
+  }
+}

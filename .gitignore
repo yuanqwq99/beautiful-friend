@@ -1,0 +1,9 @@
+# 版权内容与产物（不公开到仓库）
+*.pdf
+*.epub
+*.txt
+chapter.html
+
+# Python 缓存
+__pycache__/
+*.pyc
